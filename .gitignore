@@ -1,1 +1,4 @@
 .DS_Store
+
+# Velké video (97 MB) — drženo mimo git, blízko limitu 100 MB
+assets/warmteo-reels.mp4
